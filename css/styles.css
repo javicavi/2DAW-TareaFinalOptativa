@@ -1,0 +1,43 @@
+/* Globales */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+span {
+    font-weight: bold;
+}
+
+/* Header */
+header span {
+    font-weight: bolder;
+}
+header form {
+    display: inline;
+}
+
+/* Provocar que un submit se vea como un hipervínculo */
+.post-enlace {
+    background:none;
+    border:none;
+    color:blue;
+    text-decoration:underline;
+    cursor:pointer;
+    padding:0;
+}
+
+/* Mensajes de retroalimentación para el usuario (SESSION) */
+.success {
+    color: #155724;
+}
+
+.info {
+    color: #004085;
+}
+
+.error {
+    color: #721c24;
+}
+
+.success, .info, .error {
+    font-weight: bold;
+}
